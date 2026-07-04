@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="methods" thread-count="3">
+<!--<suite name="Suite">-->
+	<!--<test thread-count="5" name="Test Google and Facebook">-->
+	<listeners>
+		<listener
+			class-name="com.testngpractice.listeners.TestListeners"/>
+	</listeners>
+	<test name="Test Google and Facebook">
+		<classes>
+			<class name="com.testngpractice.tests.test1">
+				<!--<methods>
+					<include name="testGoogle"/>
+								
+				</methods>-->
+			</class>
+			<class name="com.testngpractice.tests.Test2">
+				
+			</class>
+		</classes>
+	</test>
+
+
+</suite> 
